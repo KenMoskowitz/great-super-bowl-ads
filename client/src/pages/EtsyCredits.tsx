@@ -19,7 +19,7 @@ const relatedLinks = [
 export default function EtsyCredits() {
   return (
     <CommercialPage
-      heroImage="https://files.manuscdn.com/user_upload_by_module/session_file/310519663141268147/wDgpfeikURjrzeeq.jpg"
+      heroImage="/images/etsy-hero.jpg"
       badge="Super Bowl LVIII · February 11, 2024 · Etsy's First Super Bowl"
       title="Etsy: Thank You, France"
       subtitle="Complete Production Credits"
@@ -29,7 +29,7 @@ export default function EtsyCredits() {
       kenAchievement="Etsy's first-ever Super Bowl commercial — a historic debut on advertising's biggest stage"
       thumbnailImage="/thumbnails/etsy-thank-you-france.jpg"
       youtubeId="cXT8JgdvCHc"
-      videoSrc="/manus-storage/GiftMode_Etsy_s2024BigGameCommercial_94faa6fc.mp4"
+      videoSrc="/videos/etsy-thank-you-france.mp4"
       youtubeTitle='Etsy "Thank You, France" Super Bowl LVIII 2024 Commercial'
       airDate="Feb 11, 2024"
       superBowl="Super Bowl LVIII"
@@ -107,7 +107,7 @@ export default function EtsyCredits() {
       schemaVideoId="EgaRKjuYtRg"
       schemaUploadDate="2024-02-11"
       schemaBreadcrumb="Etsy: Thank You, France '24"
-      schemaUrl="https://greatestsuperbowlads.com/etsy-thank-you-france"
+      schemaUrl="https://superbowladvault.com/etsy-thank-you-france"
     />
   );
 }

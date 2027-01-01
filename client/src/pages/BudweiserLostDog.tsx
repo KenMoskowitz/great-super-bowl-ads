@@ -29,7 +29,7 @@ export default function BudweiserLostDog() {
       kenAchievement="The most shared Super Bowl ad of 2015 — watched over 50 million times online and beloved by audiences worldwide"
       thumbnailImage="/thumbnails/budweiser-lost-dog.jpg"
       youtubeId="Tu10xwlwWEk"
-      videoSrc="/manus-storage/BudweiserLostDogSuperBowlCommercial_ffffe0cc.mp4"
+      videoSrc="/videos/budweiser-lost-dog.mp4"
       youtubeTitle='Budweiser "Lost Dog" Super Bowl XLIX 2015 Commercial'
       airDate="Feb 1, 2015"
       superBowl="Super Bowl XLIX"
@@ -101,7 +101,7 @@ export default function BudweiserLostDog() {
       schemaVideoId="Tu10xwlwWEk"
       schemaUploadDate="2015-02-01"
       schemaBreadcrumb="Budweiser: Lost Dog '15"
-      schemaUrl="https://greatestsuperbowlads.com/budweiser-lost-dog"
+      schemaUrl="https://superbowladvault.com/budweiser-lost-dog"
     />
   );
 }

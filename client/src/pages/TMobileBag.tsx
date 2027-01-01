@@ -29,7 +29,7 @@ export default function TMobileBag() {
       kenAchievement="One of the most viral Super Bowl ads of 2017 — the Martha & Snoop pairing became a cultural phenomenon"
       thumbnailImage="/thumbnails/tmobile-bag-of-unlimited.jpg"
       youtubeId="eVdGG_MYXpY"
-      videoSrc="/manus-storage/TMobileSuperBowlCommercial2017SnoopDoggandMarthaStewart_3a1599fa.mp4"
+      videoSrc="/videos/tmobile-bag-of-unlimited.mp4"
       youtubeTitle='T-Mobile "#BagOfUnlimited" Super Bowl LI 2017 Commercial'
       airDate="Feb 5, 2017"
       superBowl="Super Bowl LI"
@@ -97,7 +97,7 @@ export default function TMobileBag() {
       schemaVideoId="0RRmDKFXFac"
       schemaUploadDate="2017-02-05"
       schemaBreadcrumb="T-Mobile: #BagOfUnlimited '17"
-      schemaUrl="https://greatestsuperbowlads.com/tmobile-bag-of-unlimited"
+      schemaUrl="https://superbowladvault.com/tmobile-bag-of-unlimited"
     />
   );
 }

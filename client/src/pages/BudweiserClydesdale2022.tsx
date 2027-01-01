@@ -29,7 +29,7 @@ export default function BudweiserClydesdale2022() {
       kenAchievement="One of Ken's 10 Super Bowl contributions — part of his long creative partnership with Budweiser's iconic Clydesdale franchise"
       thumbnailImage="/thumbnails/budweiser-clydesdales-journey.jpg"
       youtubeId="H3WRqDrA0cY"
-      videoSrc="/manus-storage/SuperBowlLVI(56)Commercial_Budweiser-AClydesdale'sJourney(2022)_984b63a5.mp4"
+      videoSrc="/videos/budweiser-clydesdales-journey.mp4"
       youtubeTitle="Budweiser A Clydesdale's Journey Super Bowl LVI 2022 Commercial"
       airDate="Feb 13, 2022"
       superBowl="Super Bowl LVI"
@@ -83,7 +83,7 @@ export default function BudweiserClydesdale2022() {
       schemaVideoId="H3WRqDrA0cY"
       schemaUploadDate="2022-02-13"
       schemaBreadcrumb="Budweiser: A Clydesdale's Journey '22"
-      schemaUrl="https://greatestsuperbowlads.com/budweiser-clydesdales-journey"
+      schemaUrl="https://superbowladvault.com/budweiser-clydesdales-journey"
     />
   );
 }

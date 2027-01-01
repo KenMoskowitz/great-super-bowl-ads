@@ -29,7 +29,7 @@ export default function MMsJustMyShell() {
       kenAchievement="One of the most-laughed-at Super Bowl ads of 2012 — Red M&M's dance became an instant pop culture moment"
       thumbnailImage="/thumbnails/mms-just-my-shell.jpg"
       youtubeId="Azs1lbG2eOU"
-      videoSrc="/manus-storage/M&M's-JustMyShell(2012,USA)_eea38384.mp4"
+      videoSrc="/videos/mms-just-my-shell.mp4"
       youtubeTitle="M&M's Just My Shell Super Bowl XLVI 2012 Commercial"
       airDate="Feb 5, 2012"
       superBowl="Super Bowl XLVI"
@@ -98,7 +98,7 @@ export default function MMsJustMyShell() {
       schemaVideoId="WK7lIjFsGvg"
       schemaUploadDate="2012-02-05"
       schemaBreadcrumb="M&M's: Just My Shell '12"
-      schemaUrl="https://greatestsuperbowlads.com/mms-just-my-shell"
+      schemaUrl="https://superbowladvault.com/mms-just-my-shell"
     />
   );
 }

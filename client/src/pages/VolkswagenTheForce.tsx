@@ -29,7 +29,7 @@ export default function VolkswagenTheForce() {
       kenAchievement="Voted #9 on YouTube's Top 10 Videos of 2011 — one of the most viral Super Bowl ads ever made, with over 60 million views"
       thumbnailImage="/thumbnails/volkswagen-the-force.jpg"
       youtubeId="u48RXO2HzXo"
-      videoSrc="/manus-storage/TheForce-VolkswagenCommercial_3dbbf3e3.mp4"
+      videoSrc="/videos/volkswagen-the-force.mp4"
       youtubeTitle='Volkswagen "The Force" Super Bowl XLV 2011 Commercial'
       airDate="Feb 6, 2011"
       superBowl="Super Bowl XLV"
@@ -103,7 +103,7 @@ export default function VolkswagenTheForce() {
       schemaVideoId="u48RXO2HzXo"
       schemaUploadDate="2011-02-06"
       schemaBreadcrumb="Volkswagen: The Force '11"
-      schemaUrl="https://greatestsuperbowlads.com/volkswagen-the-force"
+      schemaUrl="https://superbowladvault.com/volkswagen-the-force"
     />
   );
 }
