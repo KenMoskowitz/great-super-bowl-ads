@@ -29,7 +29,7 @@ export default function BudLightTPain() {
       kenAchievement="Ken's first Super Bowl commercial — the beginning of a 16-year, 10-commercial Super Bowl legacy spanning Budweiser, VW, M&M's, T-Mobile, Bubly, Etsy, State Farm, and more"
       thumbnailImage="/thumbnails/bud-light-tpain.jpg"
       youtubeId="bDhjcP02GQg"
-      videoSrc="/manus-storage/t-painbudlightsuperbowl44commercialhd_e2ac0858.mp4"
+      videoSrc="/videos/bud-light-tpain.mp4"
       youtubeTitle="Bud Light T-Pain Voice Super Bowl XLIV 2010 Commercial"
       airDate="Feb 7, 2010"
       superBowl="Super Bowl XLIV"
@@ -98,7 +98,7 @@ export default function BudLightTPain() {
       schemaVideoId="N-7tcRYy8Qg"
       schemaUploadDate="2010-02-07"
       schemaBreadcrumb="Bud Light: T-Pain Voice '10"
-      schemaUrl="https://greatestsuperbowlads.com/bud-light-tpain"
+      schemaUrl="https://superbowladvault.com/bud-light-tpain"
     />
   );
 }

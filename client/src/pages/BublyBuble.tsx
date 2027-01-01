@@ -29,7 +29,7 @@ export default function BublyBuble() {
       kenAchievement="One of the most-talked-about comedic Super Bowl ads of 2019 — a perfect showcase of Ken's wit and wordplay expertise"
       thumbnailImage="/thumbnails/bubly-buble.jpg"
       youtubeId="rrk6QQfAZpc"
-      videoSrc="/manus-storage/bubly-buble-superbowl-2019_5ae9d3df.mp4"
+      videoSrc="/videos/bubly-buble.mp4"
       youtubeTitle='Bubly "Bublé vs. Bubly" Super Bowl LIII 2019 Commercial'
       airDate="Feb 3, 2019"
       superBowl="Super Bowl LIII"
@@ -96,7 +96,7 @@ export default function BublyBuble() {
       schemaVideoId="rrk6QQfAZpc"
       schemaUploadDate="2019-02-03"
       schemaBreadcrumb="Bubly: Bublé vs. Bubly '19"
-      schemaUrl="https://greatestsuperbowlads.com/bubly-buble"
+      schemaUrl="https://superbowladvault.com/bubly-buble"
     />
   );
 }

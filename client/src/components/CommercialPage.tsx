@@ -186,7 +186,7 @@ export default function CommercialPage({
   // schema points at our own thumbnail image and video file, not a
   // YouTube embed.
   useEffect(() => {
-    const siteOrigin = "https://greatestsuperbowlads.com";
+    const siteOrigin = "https://superbowladvault.com";
     const videoObject: Record<string, unknown> = {
       "@type": "VideoObject",
       "name": title,
@@ -523,7 +523,7 @@ export default function CommercialPage({
           </div>
           <div style={{ fontFamily: sans, fontSize: "0.65rem", fontWeight: 400, color: "#5A5248", textAlign: "right" }}>
             <div>10 Super Bowl Commercials · 2010–2026</div>
-            <div style={{ marginTop: "2px" }}>greatestsuperbowlads.com</div>
+            <div style={{ marginTop: "2px" }}>superbowladvault.com</div>
           </div>
         </div>
       </footer>

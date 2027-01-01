@@ -29,7 +29,7 @@ export default function StateFarmAgent() {
       kenAchievement="This commercial topped the USA Today Ad Meter survey — the most popular Super Bowl ad of 2024"
       thumbnailImage="/thumbnails/state-farm-agent.jpg"
       youtubeId="86DNiIg3Lyk"
-      videoSrc="/manus-storage/SuperBowlLVIII(58)Commercial_StateFarm-ArnoldSchwarzeneggerNeighbaaa(2024)_376df8a4.mp4"
+      videoSrc="/videos/state-farm-agent.mp4"
       youtubeTitle='State Farm "Agent State Farm" Super Bowl LVIII 2024 Commercial'
       airDate="Feb 11, 2024"
       superBowl="Super Bowl LVIII"
@@ -104,7 +104,7 @@ export default function StateFarmAgent() {
       schemaVideoId="86DNiIg3Lyk"
       schemaUploadDate="2024-02-11"
       schemaBreadcrumb="State Farm: Agent State Farm '24"
-      schemaUrl="https://greatestsuperbowlads.com/state-farm-agent"
+      schemaUrl="https://superbowladvault.com/state-farm-agent"
     />
   );
 }

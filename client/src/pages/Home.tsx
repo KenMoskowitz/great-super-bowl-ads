@@ -30,7 +30,7 @@ export default function Home() {
       kenAchievement="This marks Ken Moskowitz's 10th Super Bowl commercial — a milestone achieved by only a handful of advertising writers in history. Spanning 16 years (2010–2026), his portfolio represents some of the most-watched, most-shared, and most-awarded commercials in Super Bowl history."
       thumbnailImage="/thumbnails/budweiser-american-icons.jpg"
       youtubeId="a_mh-v02-Tw"
-      videoSrc="/manus-storage/BudweiserSuperBowlLXCommercial'AmericanIcons'_35b4d64f.mp4"
+      videoSrc="/videos/budweiser-american-icons.mp4"
       youtubeTitle='Budweiser "American Icons" Super Bowl LX 2026 Commercial — Clydesdale and Eagle'
       airDate="February 8, 2026"
       superBowl="Super Bowl LX — New Orleans, LA"
@@ -115,7 +115,7 @@ export default function Home() {
       schemaVideoId="a_mh-v02-Tw"
       schemaUploadDate="2026-02-08"
       schemaBreadcrumb='Budweiser "American Icons" Super Bowl LX 2026'
-      schemaUrl="https://greatestsuperbowlads.com/budweiser-american-icons"
+      schemaUrl="https://superbowladvault.com/budweiser-american-icons"
     />
   );
 }
